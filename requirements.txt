@@ -1,0 +1,7 @@
+Flask
+flask-cors
+SpeechRecognition
+gTTS
+playsound==1.2.2
+pyaudio
+python-dotenv
